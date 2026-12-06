@@ -2,9 +2,8 @@
 
 A Gradio app for the engineering lab front desk. A technician starts a booking for a student or a researcher, adds instrument bookings, and then sees a receipt and a chart of the hours booked per instrument.
 
-**Course:** Programming and Problem-Solving (DBT7286), Symbiosis International University Dubai
-**Instructor:** Dr. C. Komathi Jeyakaran
-**Author:** Roish Joseph (PNR: ______)
+
+**Author:** Roish Joseph 
 
 ## What it does
 
